@@ -1,0 +1,17 @@
+<general prefijo="nokia_" delay="500" pina="2" pinb="3" pinc="4" pind="5" refresh="20" stereo="false" />
+
+<estilo titulo="Estilo 1" base="snd/base.mp3" s1="snd/pista1.mp3" s2="snd/pista2.mp3" s3="snd/pista3.mp3" s4="snd/pista4.mp3" />
+
+<estilo titulo="Estilo 2" base="snd/base.mp3" s1="snd/pista1.mp3" s2="snd/pista2.mp3" s3="snd/pista3.mp3" s4="snd/pista4.mp3" />
+
+<estilo titulo="Estilo 3" base="snd/base.mp3" s1="snd/pista1.mp3" s2="snd/pista2.mp3" s3="snd/pista3.mp3" s4="snd/pista4.mp3" />
+
+
+<pad titulo="pad1" sonido="snd/pista1.mp3" />
+<pad titulo="pad2" sonido="snd/pista2.mp3" />
+<pad titulo="pad3" sonido="snd/pista3.mp3" />
+<pad titulo="pad4" sonido="snd/pista1.mp3" />
+<pad titulo="pad5" sonido="snd/pista2.mp3" />
+<pad titulo="pad6" sonido="snd/pista3.mp3" />
+<pad titulo="pad7" sonido="snd/pista1.mp3" />
+<pad titulo="pad8" sonido="snd/pista2.mp3" />

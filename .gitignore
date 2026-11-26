@@ -1,0 +1,17 @@
+# External assets excluded from the repository (published as loop-assets.zip)
+docs/nS60_jme_sdk_3rd_e_FP1.rar
+docs/nokia_loop/nS60_jme_sdk_3rd_e_FP1.rar
+docs/nokia_loop/nS60_jme_sdk_3rd_e_FP1/data2.cab
+
+# Reference copies of other projects / legacy backups
+Copia de */
+Backup_old/
+
+# OS and editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+*.log
+*.depend
+*.layout

@@ -1,0 +1,80 @@
+<general prefijo="nokia_" pulsado="0" delay="500" width="640" height="720" pina="2" pinb="3" pinc="4" pind="5" refresh="20" />
+
+<estilo titulo="Detroit" base="snd/bases/Detroit.raw" s1="snd/samples/Detroit_House_Chord.raw" s2="snd/samples/Detroit_House_Electro_Tom.raw" s3="snd/samples/Detroit_House_Pulse.raw" s4="snd/samples/Detroit_House_Uh.raw" />
+
+<estilo titulo="DnB" base="snd/bases/DnB.raw" s1="snd/samples/DnB_Bark.raw" s2="snd/samples/DnB_Dive.raw" s3="snd/samples/DnB_Female_Vox_Hit.raw" s4="snd/samples/DnB_Ooh.raw" />
+
+<estilo titulo="Dubstep" base="snd/bases/Dubstep.raw" s1="snd/samples/New_Grime_Dubstep_Bass1.raw" s2="snd/samples/New_Grime_Dubstep_Bass2.raw" s3="snd/samples/French_Electro_Vocoder 1.raw" s4="snd/samples/New_Grime_Dubstep_Synth.raw" />
+
+<estilo titulo="French Electro" base="snd/bases/French_Electro.raw" s1="snd/samples/French_Electro_Kick_Drum.raw" s2="snd/samples/French_Electro_Prophet_Sound.raw" s3="snd/samples/French_Electro_Vocoder 1.raw" s4="snd/samples/French_Electro_Vocoder 2.raw" />
+
+<estilo titulo="Funk" base="snd/bases/Funk.raw" s1="snd/samples/Funk_Bass_Stab.raw" s2="snd/samples/Funk_Guitar_Stab.raw" s3="snd/samples/Funk_Horns.raw" s4="snd/samples/Funk_Organ.raw" />
+
+<estilo titulo="Hip Hop" base="snd/bases/Hip_Hop.raw" s1="snd/samples/Hip_Hop_Ah.raw" s2="snd/samples/Hip_Hop_Fx_Hit.raw" s3="snd/samples/Hip_Hop_Scratch.raw" s4="snd/samples/Hip_Hop_Yeah.raw" />
+
+<estilo titulo="Old School Hip Hop" base="snd/bases/Old_School_Hip_Hop.raw" s1="snd/samples/Old_School_Hip_Hop_Break.raw" s2="snd/samples/Old_School_Hip_Hop_CutHigh.raw" s3="snd/samples/Old_School_Hip_Hop_CutScratch.raw" s4="snd/samples/Old_School_Hip_Hop_Scratch.raw" />
+
+<estilo titulo="Poodlism" base="snd/bases/Poodlism.raw" s1="snd/samples/Poodlism_Clipper.raw" s2="snd/samples/Poodlism_Squeaker.raw" s3="snd/samples/Poodlism_Woagh.raw" s4="snd/samples/Poodlism_Yap.raw" />
+
+<estilo titulo="Reggaeton" base="snd/bases/Reggaeton.raw" s1="snd/samples/Raggaeton_Clap.raw" s2="snd/samples/Raggaeton_Synth.raw" s3="snd/samples/Raggaeton_Tom_Hit.raw" s4="snd/samples/Raggaeton_Vox_Hit.raw" />
+
+<estilo titulo="2 bars @ 90 bpm" base="snd/bases/2_bars_@_90_bpm.raw" s1="snd/samples/Detroit_House_Chord.raw" s2="snd/samples/Detroit_House_Electro_Tom.raw" s3="snd/samples/Detroit_House_Pulse.raw" s4="snd/samples/Detroit_House_Uh.raw" />
+
+<estilo titulo="2 bars @ 120 bpm" base="2_bars_@_120_bpm.raw" s1="snd/samples/DnB_Bark.raw" s2="snd/samples/DnB_Dive.raw" s3="snd/samples/DnB_Female_Vox_Hit.raw" s4="snd/samples/DnB_Ooh.raw" />
+
+<estilo titulo="2 bars @ 140 bpm" base="snd/bases/2_bars_@_140_bpm.raw" s1="snd/samples/New_Grime_Dubstep_Bass1.raw" s2="snd/samples/New_Grime_Dubstep_Bass2.raw" s3="snd/samples/French_Electro_Vocoder 1.raw" s4="snd/samples/New_Grime_Dubstep_Synth.raw" />
+
+<estilo titulo="2 bars @ 170 bpm" base="snd/bases/2_bars_@_170_bpm.raw" s1="snd/samples/Poodlism_Clipper.raw" s2="snd/samples/Poodlism_Squeaker.raw" s3="snd/samples/Poodlism_Woagh.raw" s4="snd/samples/Poodlism_Yap.raw" />
+
+<estilo titulo="4 bars @ 90 bpm" base="snd/bases/4_bars_@_90_bpm.raw" s1="snd/samples/Detroit_House_Chord.raw" s2="snd/samples/Detroit_House_Electro_Tom.raw" s3="snd/samples/Detroit_House_Pulse.raw" s4="snd/samples/Detroit_House_Uh.raw" />
+
+<estilo titulo="4 bars @ 120 bpm" base="4_bars_@_120_bpm.raw" s1="snd/samples/DnB_Bark.raw" s2="snd/samples/DnB_Dive.raw" s3="snd/samples/DnB_Female_Vox_Hit.raw" s4="snd/samples/DnB_Ooh.raw" />
+
+<estilo titulo="4 bars @ 140 bpm" base="snd/bases/4_bars_@_140_bpm.raw" s1="snd/samples/New_Grime_Dubstep_Bass1.raw" s2="snd/samples/New_Grime_Dubstep_Bass2.raw" s3="snd/samples/French_Electro_Vocoder 1.raw" s4="snd/samples/New_Grime_Dubstep_Synth.raw" />
+
+<estilo titulo="4 bars @ 170 bpm" base="snd/bases/4_bars_@_170_bpm.raw" s1="snd/samples/Poodlism_Clipper.raw" s2="snd/samples/Poodlism_Squeaker.raw" s3="snd/samples/Poodlism_Woagh.raw" s4="snd/samples/Poodlism_Yap.raw" />
+
+<estilo titulo="8 bars @ 90 bpm" base="snd/bases/8_bars_@_90_bpm.raw" s1="snd/samples/Detroit_House_Chord.raw" s2="snd/samples/Detroit_House_Electro_Tom.raw" s3="snd/samples/Detroit_House_Pulse.raw" s4="snd/samples/Detroit_House_Uh.raw" />
+
+<estilo titulo="8 bars @ 120 bpm" base="8_bars_@_120_bpm.raw" s1="snd/samples/DnB_Bark.raw" s2="snd/samples/DnB_Dive.raw" s3="snd/samples/DnB_Female_Vox_Hit.raw" s4="snd/samples/DnB_Ooh.raw" />
+
+<estilo titulo="8 bars @ 140 bpm" base="snd/bases/8_bars_@_140_bpm.raw" s1="snd/samples/New_Grime_Dubstep_Bass1.raw" s2="snd/samples/New_Grime_Dubstep_Bass2.raw" s3="snd/samples/French_Electro_Vocoder 1.raw" s4="snd/samples/New_Grime_Dubstep_Synth.raw" />
+
+<estilo titulo="8 bars @ 170 bpm" base="snd/bases/8_bars_@_170_bpm.raw" s1="snd/samples/Poodlism_Clipper.raw" s2="snd/samples/Poodlism_Squeaker.raw" s3="snd/samples/Poodlism_Woagh.raw" s4="snd/samples/Poodlism_Yap.raw" />
+
+<pad titulo="Detroit House Chord" sonido="snd/samples/Detroit_House_Chord.raw" />
+<pad titulo="Detroit House Electro Tom" sonido="snd/samples/Detroit_House_Electro_Tom.raw" />
+<pad titulo="Detroit House Pulse" sonido="snd/samples/Detroit_House_Pulse.raw" />
+<pad titulo="Detroit House Uh" sonido="snd/samples/Detroit_House_Uh.raw" />
+<pad titulo="DnB Bark" sonido="snd/samples/DnB_Bark.raw" />
+<pad titulo="DnB Dive" sonido="snd/samples/DnB_Dive.raw" />
+<pad titulo="DnB Female Vox Hit" sonido="snd/samples/DnB_Female_Vox_Hit.raw" />
+<pad titulo="DnB Ooh" sonido="snd/samples/DnB_Ooh.raw" />
+<pad titulo="New Grime Dubstep Bass1" sonido="snd/samples/New_Grime_Dubstep_Bass1.raw" />
+<pad titulo="New Grime Dubstep Bass2" sonido="snd/samples/New_Grime_Dubstep_Bass2.raw" />
+<pad titulo="French Electro Vocoder 1" sonido="snd/samples/French_Electro_Vocoder 1.raw" />
+<pad titulo="New_Grime Dubstep Synth" sonido="snd/samples/New_Grime_Dubstep_Synth.raw" />
+<pad titulo="French Electro Kick Drum" sonido="snd/samples/French_Electro_Kick_Drum.raw" />
+<pad titulo="French Electro Prophet Sound" sonido="snd/samples/French_Electro_Prophet_Sound.raw" />
+<pad titulo="French Electro Vocoder 1" sonido="snd/samples/French_Electro_Vocoder 1.raw" />
+<pad titulo="French Electro Vocoder 2" sonido="snd/samples/French_Electro_Vocoder 2.raw" />
+<pad titulo="Funk Bass Stab" sonido="snd/samples/Funk_Bass_Stab.raw" />
+<pad titulo="Funk Guitar Stab" sonido="snd/samples/Funk_Guitar_Stab.raw" />
+<pad titulo="Funk Horns" sonido="snd/samples/Funk_Horns.raw" />
+<pad titulo="Funk Organ" sonido="snd/samples/Funk_Organ.raw" />
+<pad titulo="Hip Hop Ah" sonido="snd/samples/Hip_Hop_Ah.raw" />
+<pad titulo="Hip Hop Fx Hit" sonido="snd/samples/Hip_Hop_Fx_Hit.raw" />
+<pad titulo="Hip Hop Scratch" sonido="snd/samples/Hip_Hop_Scratch.raw" />
+<pad titulo="Hip Hop Yeah" sonido="snd/samples/Hip_Hop_Yeah.raw" />
+<pad titulo="Old School Hip Hop Break" sonido="sndsamples/Old_School_Hip_Hop_Break.raw" />
+<pad titulo="Old School Hip Hop CutHigh" sonido="snd/samples/Old_School_Hip_Hop_CutHigh.raw" />
+<pad titulo="Old School Hip Hop CutScratch" sonido="snd/samples/Old_School_Hip_Hop_CutScratch.raw" />
+<pad titulo="Old School Hip Hop Scratch" sonido="snd/samples/Old_School_Hip_Hop_Scratch.raw" />
+<pad titulo="Poodlism Clipper" sonido="snd/samples/Poodlism_Clipper.raw" />
+<pad titulo="Poodlism Squeaker" sonido="sndsamples/Poodlism_Squeaker.raw" />
+<pad titulo="Poodlism Woagh" sonido="snd/samples/Poodlism_Woagh.raw" />
+<pad titulo="Poodlism Yap" sonido="snd/samples/Poodlism_Yap.raw" />
+<pad titulo="Raggaeton Clap" sonido="snd/samples/Raggaeton_Clap.raw" />
+<pad titulo="Raggaeton Synth" sonido="snd/samples/Raggaeton_Synth.raw" />
+<pad titulo="Raggaeton Tom Hit" sonido="snd/samples/Raggaeton_Tom_Hit.raw" />
+<pad titulo="Raggaeton Vox Hit" sonido="snd/samples/Raggaeton_Vox_Hit.raw" />
